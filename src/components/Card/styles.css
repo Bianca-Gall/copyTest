@@ -1,0 +1,12 @@
+.card {
+  width: 250px;
+  height: 300px;
+  margin-left: 20px;
+  margin-top: 200px;
+
+  /* Borda Neon */
+  border: 2px solid #00ff00;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00;
+}

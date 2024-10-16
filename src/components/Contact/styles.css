@@ -1,0 +1,12 @@
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 300px;
+    background-color: #054d45;
+    top: 300px;
+}
+h3{
+    color: #f1f7f7;
+}

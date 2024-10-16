@@ -1,0 +1,20 @@
+.about{
+    display: flex;]
+}
+
+.aboutRight{    
+display: inline-block;
+width: 60%;
+margin: 10px;
+padding-bottom: 20px;
+}
+.aboutLeft{    
+display: inline-block;
+width: 40%;
+}
+.aboutText{
+color: #f1f7f7;
+font-family: "Chakra Petch";
+letter-spacing: 1px;
+
+}
