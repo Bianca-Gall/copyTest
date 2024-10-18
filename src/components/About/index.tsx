@@ -1,14 +1,14 @@
 import "./styles.css";
-
+import circuit from "../../assets/circuit.png";
 
 const About = () => {
   return (
     <div className="about">
       <div className="aboutLeft">
         <img
-          src="https://images.unsplash.com/photo-1556740738-b780fe5bdaa4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80"
+          src={circuit}
           alt="Deserto com cactos na lateral direita"
-        />
+        className="aboutImage"/>
       </div>
       <div className="aboutRight">
         <h1 >Sobre a CactosTech</h1>

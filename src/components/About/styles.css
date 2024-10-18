@@ -1,5 +1,5 @@
 .about{
-    display: flex;]
+    display: flex;
 }
 
 .aboutRight{    
@@ -16,5 +16,8 @@ width: 40%;
 color: #f1f7f7;
 font-family: "Chakra Petch";
 letter-spacing: 1px;
-
+}
+.aboutImage{
+height: 100%;
+opacity: 0.1;
 }

@@ -22,7 +22,7 @@
   top: 5%;
 }
 .heroLogoCactos {
-  width:16%;
+  width: 16%;
 }
 .heroLogoCactosTech {
   width: 30%;
@@ -37,8 +37,33 @@
   z-index: 10;
   display: block;
   letter-spacing: 3px;
-  text-shadow: 0 0 10px #39ff14, 0 0 10px #39ff14;
+  /* text-shadow: 0 0 10px #39ff14, 0 0 10px #39ff14; */
 }
+.heroSocialMedia {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: absolute;
+  top: 40%;
+  z-index: 10;
+  left: 0;
+}
+.heroBar {
+  width: 300px;
+  height: 30px;
+  background: #a4c346;
+  margin-right: 0;
+  border-radius: 0 8px 8px 0;
+}
+.heroLottie {
+  margin-left: 10px;
+  background-color: #6ead87;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  padding: 4px;
+}
+
 /* Estilos para telas médias (tablets) */
 @media only screen and (max-width: 768px) {
   .hero {

@@ -2,6 +2,10 @@ import "./styles.css";
 import desert from "../../assets/desert.jpeg";
 import cactosSemFundo from "../../assets/cactosSemFundo.png";
 import cactostechSemFundo from "../../assets/cactostechSemFundo.png";
+import Lottie from "lottie-react";
+import instagram from "../../assets/instagram.json";
+
+
 const Hero = () => {
   return (
     <div className="hero">
@@ -21,6 +25,10 @@ const Hero = () => {
           alt="Logomarca CactosTech"
           className="heroLogoCactosTech"
         />
+      </div>
+      <div className="heroSocialMedia">
+        <div className="heroBar"></div>
+        <Lottie animationData={instagram} loop={true}  className="heroLottie" />
       </div>
       <p className="heroText">
         Transformamos desafios <br />
