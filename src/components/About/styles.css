@@ -1,23 +1,32 @@
-.about{
-    display: flex;
+.about {
+  display: flex;
+  background-color: #6ead87;
+  position: relative;
 }
 
-.aboutRight{    
-display: inline-block;
-width: 60%;
-margin: 10px;
-padding-bottom: 20px;
+.aboutRight {
+  display: inline-block;
+  width: 60%;
+  margin: 10px;
+  padding-bottom: 20px;
 }
-.aboutLeft{    
-display: inline-block;
-width: 40%;
+.aboutLeft {
+  display: inline-block;
+  width: 40%;
+  position: relative;
+  z-index: 10;
 }
-.aboutText{
-color: #f1f7f7;
-font-family: "Chakra Petch";
-letter-spacing: 1px;
+.aboutText {
+  color: #054d45;
+  font-family: "Chakra Petch";
+  font-weight: bold;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 2;
 }
-.aboutImage{
-height: 100%;
-opacity: 0.1;
+.aboutImage {
+  /* position: absolute; */
+  height: 100%;
+  opacity: 0.1;
+  z-index: 0;
 }
