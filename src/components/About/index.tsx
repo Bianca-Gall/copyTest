@@ -1,5 +1,5 @@
 import "./styles.css";
-import circuit from "../../assets/circuit.png";
+import circuit from "../../assets/cactos/circuit.png";
 
 const About = () => {
   return (

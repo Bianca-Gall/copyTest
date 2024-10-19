@@ -1,6 +1,6 @@
 .whatWeDo {
   position: relative;
-  background-color: #a4c346;
+  background-color: #054d45;
 }
 
 .topWhatWeDo {
@@ -9,7 +9,7 @@
   align-items: center;
   width: 100%;
   height: 350px;
-  background-image: linear-gradient(#054d45, #a4c346);
+  background-image: linear-gradient(#6ead87,#054d45);
   flex-direction: column;
 }
 .iconWhatWeDoContainer{

@@ -1,6 +1,6 @@
 import "./styles.css";
 
-const index = () => {
+const Contact = () => {
   return (
     <div className="contact">
       {/* <h3>CNPJ</h3> */}
@@ -8,4 +8,4 @@ const index = () => {
   );
 };
 
-export default index;
+export default Contact;
