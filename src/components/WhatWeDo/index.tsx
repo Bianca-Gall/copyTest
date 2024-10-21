@@ -1,7 +1,7 @@
 import "./styles.css";
 import notebook from "../../assets/notebook.png";
 import phone from "../../assets/phone.png";
-import Card from "../../components/Card";
+import Card from "../Card";
 import Lottie from "lottie-react";
 import apple from "../../assets/iconsAnimated/apple.json";
 import android from "../../assets/iconsAnimated/android.json";  
