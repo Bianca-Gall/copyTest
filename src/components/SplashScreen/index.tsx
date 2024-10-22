@@ -10,32 +10,30 @@ const SplashScreen: React.FC<{ onStart: () => void }> = ({ onStart }) => {
   const [splashOpacity, setSplashOpacity] = useState(1);
   const [showSecondImage, setShowSecondImage] = useState(false);
 
-useEffect(() => {
-  const interval = setInterval(() => {
-    setProgress((prev) => {
-      if (prev >= 100) {
-        clearInterval(interval);
-        setTimeout(() => {
-          setShowSecondImage(true); // Exibe a segunda imagem após a logo aparecer
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setProgress((prev) => {
+        if (prev >= 100) {
+          clearInterval(interval);
           setTimeout(() => {
-            setIsSplashVisible(false); // Fade-out do splash
-            onStart(); // Redireciona para a landing page
-          }, 2000); // Delay antes de redirecionar
-        }, 500); // Delay após a logo
-        return prev;
-      }
+            setShowSecondImage(true);
+            setTimeout(() => {
+              setIsSplashVisible(false);
+              onStart();
+            }, 1000);
+          }, 500);
+          return prev;
+        }
+        if (prev === 60) {
+          setShowLogo(true);
+        }
 
-      // Mostra a logo quando o progresso atinge 70%
-      if (prev === 60) {
-        setShowLogo(true);
-      }
+        return prev + 1;
+      });
+    }, 30);
 
-      return prev + 1;
-    });
-  }, 30); // Tempo para o progresso
-
-  return () => clearInterval(interval);
-}, []);
+    return () => clearInterval(interval);
+  }, []);
 
   return (
     <div
@@ -44,14 +42,10 @@ useEffect(() => {
     >
       <div className="progressCircle">
         <div
-          className="percentage"
-          style={{
-            clipPath: `inset(0% 0% 0% ${100 - progress}%)`, // Controla a parte visível do progresso
-            transform: `rotate(${progress * 3.6}deg)` // Rotaciona para mostrar o progresso
-          }}
-        >
-          {progress}%
-        </div>
+          className="progress-fill"
+          style={{ transform: `rotate(${progress * 3.6}deg)` }}
+        />
+        <div className="percentage">{progress}%</div>
       </div>
 
       <div className="left-line" style={{ width: `${progress}%` }} />

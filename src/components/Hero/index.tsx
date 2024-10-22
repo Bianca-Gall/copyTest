@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import "./styles.css";
 import desert from "../../assets/cactos/desert.jpeg";
 import cactosSemFundo from "../../assets/cactos/cactosSemFundo.png";
@@ -6,7 +7,19 @@ import Lottie from "lottie-react";
 import instagram from "../../assets/iconsAnimated/instagram.json";
 
 
+
 const Hero = () => {
+  const [isBarVisible, setIsBarVisible] = useState(false);
+
+  useEffect(() => {
+    // Aguarda o término da animação da heroBar antes de mostrar o Lottie
+    const timer = setTimeout(() => {
+      setIsBarVisible(true);
+    }, 2000); // 2000ms (2s) é o tempo da animação da heroBar
+
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <div className="hero">
       <img
@@ -26,6 +39,7 @@ const Hero = () => {
           className="heroLogoCactosTech"
         />
       </div>
+
       <div className="heroSocialMedia">
         <div className="heroBar"></div>
         <span
@@ -36,9 +50,11 @@ const Hero = () => {
             animationData={instagram}
             loop={true}
             className="heroLottie"
+            style={{ opacity: isBarVisible ? 1 : 0 }} // Aparecerá após 2s
           />
         </span>
       </div>
+
       <p className="heroText">
         Transformamos desafios <br />
         em oportunidade <br />

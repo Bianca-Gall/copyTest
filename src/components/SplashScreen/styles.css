@@ -10,7 +10,8 @@
   transition: opacity 1s ease;
 }
 
-.left-line, .right-line {
+.left-line,
+.right-line {
   position: absolute;
   height: 5px;
   top: 50%;
@@ -32,35 +33,35 @@
 
 .progressCircle {
   position: absolute;
-  top: 70%;
-  left: 10%;
-  font-size: 24px;
-  font-weight: bold;
-  color: #f1f7f7;
-  border-radius: 50%;
+  bottom: 8%;
+  left: 4%;
   width: 100px;
   height: 100px;
+  border-radius: 50%;
+  background-color: #6ead87; /* Cor final do círculo */
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #6ead87; /* Cor do fundo */
-  overflow: hidden; /* Para esconder partes do progresso que saem do círculo */
+  overflow: hidden;
 }
 
 .percentage {
+  position: absolute;
+  font-size: 24px;
+  font-weight: bold;
+  color: #f1f7f7;
+  z-index: 1;
+}
+
+.progress-fill {
+  position: absolute;
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  background-color: #a4c346; /* Cor do progresso */
-  position: absolute;
-  clip-path: inset(0% 0% 0% ${100 - progress}%); /* Controla a parte visível do progresso */
-  transform: rotate(${progress * 3.6}deg); /* Rotaciona para mostrar o progresso */
+  background: linear-gradient(to right, #a4c346 0%, #6ead87 100%); /* Transição de cor */
   transform-origin: center;
-  display: flex; /* Para centralizar o texto */
-  justify-content: center; /* Para centralizar o texto */
-  align-items: center; /* Para centralizar o texto */
+  transition: transform 0.3s linear;
 }
-
 
 .imgSplash {
   position: absolute;
@@ -81,7 +82,7 @@
   left: 50%;
   transform: translateX(-50%);
   opacity: 0;
-  animation: fadeIn 1s forwards; /* Aparecer suavemente */
+  animation: fadeIn 1s forwards; 
 }
 
 @keyframes slideUp {
