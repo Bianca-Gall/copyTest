@@ -4,11 +4,11 @@ import circuit from "../../assets/cactos/circuit.png";
 const About = () => {
   return (
     <div className="about">
-      <img
+      {/* <img
           src={circuit}
           alt="Deserto com cactos na lateral direita"
           className="aboutImage"
-        />
+        /> */}
 
       <div>
         <h1>Sobre a CactosTech</h1>

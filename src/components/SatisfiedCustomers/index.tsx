@@ -31,12 +31,11 @@ const SatisfiedCustomers: React.FC = () => {
   };
 
   return (
-    <div id="scene">
-      <div id="left-zone">
+    <div className="content">
+      <div className="leftCustomers">
         <ul className="list">
           {Object.entries(datas).map(([clientName]) => (
-           
-           <li className="item" key={clientName}>
+            <li className="item" key={clientName}>
               <input
                 type="radio"
                 id={`radio_${clientName}`}
@@ -59,9 +58,9 @@ const SatisfiedCustomers: React.FC = () => {
         </ul>
       </div>
 
-      <div id="middle-border"></div>
+      <div className="middleBorder"></div>
 
-      <div id="right-zone">
+      <div className="rightCustomers">
         {Object.entries(datas).map(([clientName, clientText, clientImages]) =>
           selectedClient === clientName ? (
             <div className="clientContent" key={clientName}>
