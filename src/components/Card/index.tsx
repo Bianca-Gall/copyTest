@@ -1,11 +1,13 @@
-import './styles.css'
+import "./styles.css";
 
-const Card = () => {
+const Card = ({ icon, title, content }) => {
   return (
-    <div className='card'>
-      oi
+    <div className="card">
+      <i className={icon + " icon"}></i>
+      <h4 className="cardTitle">{title}</h4>
+      <p className="cardText">{content}</p>
     </div>
-  )
-}
+  );
+};
 
 export default Card;

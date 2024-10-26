@@ -4,8 +4,17 @@
   align-items: center;
   position: relative;
   width: 100%;
-  height: 100vh;
+  height: 106vh;
   overflow: hidden;
+}
+.hero::after {
+  content: ""; /* Cria o elemento de sombra */
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px; /* Altura da sombra gradiente */
+  background-image: linear-gradient(to top, #054d45, transparent);
 }
 .heroImage {
   /* position: fixed; */
@@ -30,7 +39,7 @@
 .heroText {
   font-family: "Chakra Petch";
   position: absolute;
-  top: 56%;
+  top: 53%;
   left: 5%;
   color: #f2f7f7;
   font-size: 30px;
@@ -48,6 +57,7 @@
   top: 40%;
   z-index: 10;
   left: 0;
+  cursor: pointer;
 }
 .heroBar {
   width: 0;

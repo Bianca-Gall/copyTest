@@ -7,20 +7,22 @@
 .aboutText {
   color: #f1f7f7;
   font-family: "Chakra Petch";
-  font-weight: bold;
+  /* font-weight: bold; */
   letter-spacing: 1px;
   text-indent: 20px;
   position: relative;
   z-index: 2;
 }
 .aboutImage {
-   position: absolute;
+  position: absolute;
   height: 100%;
-  opacity: 0.1;
+  opacity: 0.05;
   z-index: 0;
 }
 
-.aboutFirstLine, .aboutSecondLine, .aboutThirdLine {
+.aboutFirstLine,
+.aboutSecondLine,
+.aboutThirdLine {
   display: flex;
   flex-direction: row;
   max-width: 100%;
@@ -28,18 +30,21 @@
   align-items: center;
   margin-bottom: 20px;
 }
-.aboutFirstText, .aboutSecondText, .aboutThirdText {
+.aboutFirstText,
+.aboutSecondText,
+.aboutThirdText {
   flex: 1;
   width: 50%;
- padding: 20px;
+  padding: 20px;
 }
-.aboutFirstImg , .aboutThirdImg {
+.aboutFirstImg,
+.aboutThirdImg {
   background-color: #a4c346;
   width: 40%;
   height: 180px;
   border-radius: 100px 0 0 100px;
 }
-.aboutSecondImg  {
+.aboutSecondImg {
   background-color: #a4c346;
   width: 40%;
   height: 180px;

@@ -51,7 +51,8 @@ li.item input[type="radio"] {
 
 li.item label {
   font-size: 18px;
-  color: #054d45;
+    filter: grayscale(100%);
+  /* color: #054d45; */
   transition: color 0.3s ease;
 }
 

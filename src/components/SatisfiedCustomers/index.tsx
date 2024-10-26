@@ -9,9 +9,9 @@ type ClientsData = {
 // Dados dos clientes
 const datas: ClientsData = {
   "Maria Bolsas":
-  "Maria Bolsas é uma loja de grande prestígio em Petrópolis, com anos de experiência na venda de bolsas e acessórios. Reconhecida por sua qualidade e estilo, Maria começou vendendo na feira em frente ao Quartier e conquistou uma clientela fiel ao longo do tempo. Sua fabricação própria e variedade de produtos, de bolsas a malas, a tornaram um ponto de referência na cidade, atraindo tanto moradores quanto turistas​.",
-  "Escritora Laís": 
-  "Laís Corrêa é uma escritora de Petrópolis que, apesar de sua deficiência visual, lançou seu primeiro romance, Por um Triz, em 2023. A obra aborda temas como abuso de drogas e abandono parental, com uma narrativa envolvente e motivacional. Laís começou a escrever profissionalmente em 2020 e seu livro foi inspirado pela música Nada Vai Superar Você, combinando romantismo com reflexões profundas. Sua jornada como autora é marcada pela superação e empreendedorismo."
+    "Maria Bolsas é uma loja de grande prestígio em Petrópolis, com anos de experiência na venda de bolsas e acessórios. Reconhecida por sua qualidade e estilo, Maria começou vendendo na feira em frente ao Quartier e conquistou uma clientela fiel ao longo do tempo. Sua fabricação própria e variedade de produtos, de bolsas a malas, a tornaram um ponto de referência na cidade, atraindo tanto moradores quanto turistas​.",
+  "Escritora Laís":
+    "Laís Corrêa é uma escritora de Petrópolis que, apesar de sua deficiência visual, lançou seu primeiro romance, Por um Triz, em 2023. A obra aborda temas como abuso de drogas e abandono parental, com uma narrativa envolvente e motivacional. Laís começou a escrever profissionalmente em 2020 e seu livro foi inspirado pela música Nada Vai Superar Você, combinando romantismo com reflexões profundas. Sua jornada como autora é marcada pela superação e empreendedorismo."
 };
 
 // Importando as imagens
@@ -35,7 +35,8 @@ const SatisfiedCustomers: React.FC = () => {
       <div id="left-zone">
         <ul className="list">
           {Object.entries(datas).map(([clientName]) => (
-            <li className="item" key={clientName}>
+           
+           <li className="item" key={clientName}>
               <input
                 type="radio"
                 id={`radio_${clientName}`}

@@ -20,7 +20,7 @@ const About = () => {
               como o cacto, que floresce em condições adversas, nossa empresa é
               construída sobre os pilares da resiliência e adaptação. Nosso foco
               é desenvolver tecnologias robustas, eficientes e centradas no
-              usuário, que capacitam empresas a superar desafios e crescer.{" "}
+              usuário, que capacitam empresas a superar desafios e crescer.
               <br /> <br />
             </p>
           </div>
