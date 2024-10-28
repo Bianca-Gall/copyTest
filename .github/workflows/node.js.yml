@@ -1,0 +1,50 @@
+name: Deploy to Server via SSH
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up SSH agent
+        uses: webfactory/ssh-agent@v0.5.4
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+
+      - name: Verify SSH connection
+        run: ssh -o StrictHostKeyChecking=no fonta@179.151.228.10 "echo 'SSH connection successful'"          
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build the project
+        run: npm run build
+
+      - name: Deploy to server
+        run: |
+          ssh -o StrictHostKeyChecking=no fonta@179.151.228.10 "
+            cd /home/fonta/landing-page &&
+            git pull origin main &&
+            npm install &&
+            npm run build &&
+            if pm2 describe landing-page > /dev/null; then pm2 restart landing-page; else pm2 start npm --name landing-pages -- start; fi
+          "
+
+      - name: Move build files to /var/www/html
+        run: |
+          ssh -o StrictHostKeyChecking=no fonta@179.151.228.10 "
+            echo '${{ secrets.SSH_SUDO_PASSWORD }}' | sudo -S cp -R /home/fonta/landing-page/build/* /var/www/html/ &&
+            echo '${{ secrets.SSH_SUDO_PASSWORD }}' | sudo -S chown -R www-data:www-data /var/www/html/
+          "
