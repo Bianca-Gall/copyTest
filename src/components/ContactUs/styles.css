@@ -1,0 +1,10 @@
+.contactUsImg {
+  position: absolute;
+  width: 100%;
+  filter: brightness(0.5) contrast(1.2) saturate(0.8);
+}
+.contactUs {
+  position: relative;
+  z-index: 5;
+  justify-content: space-around;
+}

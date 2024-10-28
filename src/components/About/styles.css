@@ -1,0 +1,61 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-bottom: 100px;
+  background-color: #054d45;
+}
+.about::after {
+  content: ""; /* Cria o elemento de sombra */
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px; /* Altura da sombra gradiente */
+  background-image: linear-gradient(to top, #f1f7f7, transparent);
+}
+.aboutText {
+  color: #f1f7f7;
+  font-family: "Chakra Petch";
+  /* font-weight: bold; */
+  letter-spacing: 1px;
+  text-indent: 20px;
+  position: relative;
+  z-index: 2;
+}
+/* .aboutImage {
+  position:static;
+  height: 100%;
+  opacity: 0.08;
+  z-index: 0;
+} */
+.aboutFirstLine,
+.aboutSecondLine,
+.aboutThirdLine {
+  display: flex;
+  flex-direction: row;
+  max-width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.aboutFirstText,
+.aboutSecondText,
+.aboutThirdText {
+  flex: 1;
+  width: 50%;
+  padding: 20px;
+}
+.aboutFirstImg,
+.aboutThirdImg {
+  background-color: #a4c346;
+  width: 40%;
+  height: 180px;
+  border-radius: 100px 0 0 100px;
+}
+.aboutSecondImg {
+  background-color: #a4c346;
+  width: 40%;
+  height: 180px;
+  border-radius: 0 100px 100px 0;
+}
