@@ -12,7 +12,7 @@
   left: 0;
   width: 100%;
   height: 60px; /* Altura da sombra gradiente */
-  background-image: linear-gradient(to top, #f1f7f7, transparent);
+  background-image: linear-gradient(to top, #a4c346, transparent);
 }
 .aboutText {
   color: #f1f7f7;

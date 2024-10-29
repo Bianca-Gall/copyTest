@@ -49,7 +49,7 @@ const WhatWeDo = () => {
         <Card
           icon="uil uil-laptop"
           title="Sites Personalizados e Otimizados"
-          content="Criamos websites de alta performance, adaptados às suas necessidades e objetivos. Nossas soluções focam em experiência de usuário, SEO, e segurança, garantindo uma presença digital robusta para sua empresa. "
+          content="Criamos websites de alta performance, adaptados às suas necessidades e objetivos. Nossas soluções focam em experiência de usuário e segurança, garantindo uma presença digital robusta para sua empresa. "
         />
         <Card
           icon="uil uil-mobile-android"
@@ -64,7 +64,7 @@ const WhatWeDo = () => {
         <Card
           icon="uil uil-desert"
           title="Tecnologia para o Bem"
-          content="Na Cactos Tech, oferecemos desenvolvimento de software gratuito, conectando desenvolvedores desempregados a oportunidades de experiência prática. Apoiamos projetos sociais e fortalecemos o mercado com novos talentos. "
+          content="Na Cactos Tech, oferecemos desenvolvimento de software social, conectando desenvolvedores recém formados+ a oportunidades de experiência prática. Apoiamos projetos sociais e fortalecemos o mercado com novos talentos. "
         />
       </div>
     </div>

@@ -1,0 +1,29 @@
+/* Options.css */
+.options {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  overflow: hidden;
+  min-width: 600px;
+  max-width: 900px;
+  width: calc(100% - 100px);
+  height: 400px;
+}
+
+@media screen and (max-width: 798px) {
+  .options {
+    min-width: 520px;
+  }
+}
+
+@media screen and (max-width: 718px) {
+  .options {
+    min-width: 440px;
+  }
+}
+
+@media screen and (max-width: 638px) {
+  .options {
+    min-width: 360px;
+  }
+}

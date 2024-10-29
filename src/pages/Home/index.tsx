@@ -7,6 +7,7 @@ import ContactUs from "../../components/ContactUs";
 import Contact from "../../components/Contact";
 import "./styles.css";
 import SplashScreen from "../../components/SplashScreen";
+import Team from "../../components/Team";
 
 const App: React.FC = () => {
   const [isSplashVisible, setIsSplashVisible] = useState(true);
@@ -25,6 +26,7 @@ const App: React.FC = () => {
           <WhatWeDo />
           <About />
           <SatisfiedCustomers />
+          <Team />
           <ContactUs />
           <Contact />
         </div>
