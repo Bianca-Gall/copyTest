@@ -15,8 +15,8 @@ const datas: ClientsData = {
 };
 
 // Importando as imagens
-import mariaImage from "../../assets/clientsLogo/mariaBolsas.png";
-import laisImage from "../../assets/clientsLogo/escritoraLais.png";
+import mariaImage from "../../../assets/clientsLogo/mariaBolsas.png";
+import laisImage from "../../../assets/clientsLogo/escritoraLais.png";
 
 const images = {
   "Maria Bolsas": mariaImage,

@@ -1,13 +1,13 @@
 import React, { useState } from "react";
-import Hero from "../../components/Hero";
-import About from "../../components/About";
-import WhatWeDo from "../../components/WhatWeDo";
-import SatisfiedCustomers from "../../components/SatisfiedCustomers";
-import ContactUs from "../../components/ContactUs";
-import Contact from "../../components/Contact";
+import Hero from "../../components/pageComponents/Hero";
+import About from "../../components/pageComponents/About";
+import WhatWeDo from "../../components/pageComponents/WhatWeDo";
+import SatisfiedCustomers from "../../components/pageComponents/SatisfiedCustomers";
+import ContactUs from "../../components/pageComponents/ContactUs";
+import Contact from "../../components/pageComponents/Contact";
 import "./styles.css";
-import SplashScreen from "../../components/SplashScreen";
-import Team from "../../components/Team";
+import SplashScreen from "../../components/pageComponents/SplashScreen";
+import Team from "../../components/pageComponents/Team";
 
 const App: React.FC = () => {
   const [isSplashVisible, setIsSplashVisible] = useState(true);

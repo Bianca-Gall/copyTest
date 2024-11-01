@@ -1,5 +1,5 @@
 // Options.tsx
-import Option from "../Option";
+import Option from "../../singleComponents/Option";
 import "./styles.css";
 
 const Team: React.FC = () => (

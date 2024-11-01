@@ -1,10 +1,10 @@
 import { useState, useEffect } from "react";
 import "./styles.css";
-import desert from "../../assets/cactos/desert.jpeg";
-import cactosSemFundo from "../../assets/cactos/cactosSemFundo.png";
-import cactostechSemFundo from "../../assets/cactos/cactostechSemFundo.png";
+import desert from "../../../assets/cactos/desert.jpeg";
+import cactosSemFundo from "../../../assets/cactos/cactosSemFundo.png";
+import cactostechSemFundo from "../../../assets/cactos/cactostechSemFundo.png";
 import Lottie from "lottie-react";
-import instagram from "../../assets/iconsAnimated/instagram.json";
+import instagram from "../../../assets/iconsAnimated/instagram.json";
 
 
 

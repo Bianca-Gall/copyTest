@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
-import cactosSemFundo from "../../assets/cactos/cactosSemFundo.png";
-import cactosTechSemImagem from "../../assets/cactos/cactosTechSemFundo.png";
+import cactosSemFundo from "../../../assets/cactos/cactosSemFundo.png";
+import cactosTechSemImagem from "../../../assets/cactos/cactosTechSemFundo.png";
 import "./styles.css";
 
 const SplashScreen: React.FC<{ onStart: () => void }> = ({ onStart }) => {
