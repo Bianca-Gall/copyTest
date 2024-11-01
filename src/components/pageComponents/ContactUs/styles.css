@@ -1,10 +1,76 @@
 .contactUsImg {
   position: absolute;
   width: 100%;
-  filter: brightness(0.5) contrast(1.2) saturate(0.8);
+  opacity: 0.3;
+  filter: brightness(0.4) contrast(1.4) saturate(0.8);
 }
 .contactUs {
+  top: 50px;
   position: relative;
   z-index: 5;
   justify-content: space-around;
+}
+.contactUsInputs {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 20px;
+  margin: 10px 40px;
+}
+/* .contactUsInputs > input {
+  position: relative;
+  top: 50px;
+  margin: 10px 40px;
+} */
+.contactUsLine {
+  display: flex;
+  align-items: center;
+}
+.contactUsText {
+  /* top: x; */
+  position: relative;
+  text-align: center;
+  padding: 100px;
+  color: #f1f7f7;
+  word-spacing: 10px;
+  font-family: "Chakra Petch";
+  font-size: 24px;
+  font-weight: 600;
+}
+input,textarea {
+  margin: 10px;
+  width: 300px;
+  border: none;
+  background-color: transparent;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 0 4px #a4c346, 0 0 8px #a4c346;
+  /* plaveholder-color: #a4c346; */
+  color: #a4c346;
+  font-family: "Chakra Petch";
+  font-size: 16px;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease;
+}
+
+input:hover,
+input:valid, 
+textarea:hover,
+textarea:valid {
+  background-color: #f1f7f7;
+  color: #054d45;
+}
+input:focus, 
+textarea:focus {
+  outline: none;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #6ead87;
+}
+.contactUsButton {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 20px;
 }
