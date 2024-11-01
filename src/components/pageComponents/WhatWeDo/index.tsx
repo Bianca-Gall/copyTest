@@ -6,7 +6,7 @@ import Lottie from "lottie-react";
 import apple from "../../../assets/iconsAnimated/apple.json";
 import android from "../../../assets/iconsAnimated/android.json";
 import Point from "../../singleComponents/Point";
-import Technologies from "../Technologies";
+import Technologies from "../../singleComponents/Technologies";
 
 const WhatWeDo = () => {
   return (
