@@ -1,14 +1,26 @@
+.contactUs {
+  /* top: 30px; */
+  position: relative;
+  height: 670px;
+  /* z-index: 5; */
+  /* justify-content: space-around; */
+}
 .contactUsImg {
   position: absolute;
   width: 100%;
-  opacity: 0.3;
+  height: 100%;
+  opacity: 0.2;
   filter: brightness(0.4) contrast(1.4) saturate(0.8);
+  z-index: 0;
 }
-.contactUs {
-  top: 50px;
-  position: relative;
-  z-index: 5;
-  justify-content: space-around;
+.contactUs::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-image: linear-gradient(to top, #054d45, transparent);
 }
 .contactUsInputs {
   display: flex;
@@ -37,7 +49,8 @@
   font-size: 24px;
   font-weight: 600;
 }
-input,textarea {
+input,
+textarea {
   margin: 10px;
   width: 300px;
   border: none;
@@ -54,13 +67,13 @@ input,textarea {
 }
 
 input:hover,
-input:valid, 
+input:valid,
 textarea:hover,
 textarea:valid {
   background-color: #f1f7f7;
   color: #054d45;
 }
-input:focus, 
+input:focus,
 textarea:focus {
   outline: none;
 }
@@ -72,5 +85,5 @@ textarea::placeholder {
   display: flex;
   justify-content: flex-start;
   align-items: center;
-  margin-top: 20px;
+  margin-top: 30px;
 }
