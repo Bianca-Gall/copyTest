@@ -2,6 +2,8 @@ import "./styles.css";
 import contact from "../../../assets/cactos/contact.jpeg";
 import Button from "../../singleComponents/Button";
 import SocialMedia from "../../singleComponents/SocialMedia";
+import Input from "../../singleComponents/Input";
+import TextArea from "../../singleComponents/TextArea";
 
 const ContactUs = () => {
   return (
@@ -23,14 +25,11 @@ const ContactUs = () => {
             <SocialMedia />
           </div>
           <div className="contactUsInputs">
-            <input type="text" required placeholder="Nome" />
-            <input type="email" required placeholder="seuemail@mail.com" />
-            <input type="phone" required placeholder="(12) 12345-6789" />
-            <textarea
-              required
-              rows={5}
-              placeholder="Nos conte sobre o seu projeto"
-            />
+            <Input type="text" placeholder="Seu nome" />
+            <Input type="email" placeholder="seuemail@mail.com" />
+            <Input type="phone" required placeholder="(12) 12345-6789" />
+
+            <TextArea placeholder="Conte-nos sobre o seu projeto! " />
             <div className="contactUsButton">
               <Button text="ENVIAR" />
             </div>

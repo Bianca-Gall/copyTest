@@ -1,0 +1,26 @@
+textarea {
+  margin: 10px;
+  width: 300px;
+  border: none;
+  background-color: transparent;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 0 4px #a4c346, 0 0 8px #a4c346;
+  /* plaveholder-color: #a4c346; */
+  color: #a4c346;
+  font-family: "Chakra Petch";
+  font-size: 16px;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease;
+}
+textarea:hover,
+textarea:valid {
+  background-color: #f1f7f7;
+  color: #054d45;
+}
+textarea:focus {
+  outline: none;
+}
+textarea::placeholder {
+  color: #6ead87;
+}

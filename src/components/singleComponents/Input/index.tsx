@@ -1,21 +1,29 @@
-import React, { useState } from "react";
-import "./styles.css"; // Salve o CSS em um arquivo separado para manter o estilo
+import "./styles.css";
 
-const FloatingLabelInput: React.FC = () => {
-  const [value, setValue] = useState("");
+interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
+  type?: "text" | "email" | "phone";
+  placeholder?: string;
+  isError?: boolean;
+}
 
+const Input: React.FC<InputProps> = ({
+  type = "text",
+  placeholder = "",
+  isError = false,
+  ...props
+}) => {
   return (
-    <div className="container">
+    <div>
       <input
-        type="text"
-        className="input"
-        value={value}
-        onChange={(e) => setValue(e.target.value)}
+        type={type}
         required
+        placeholder={placeholder}
+        {...props}
+        className={isError ? "input-error" : "input"}
+        {...props}
       />
-      <label className={`label ${value ? "filled" : ""}`}>Your Label</label>
     </div>
   );
 };
 
-export default FloatingLabelInput;
+export default Input;
