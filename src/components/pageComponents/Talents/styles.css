@@ -15,3 +15,9 @@
   height: 60px;
   background-image: linear-gradient(to top, #054d45, transparent);
 }
+.cardTalentsContainer {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
