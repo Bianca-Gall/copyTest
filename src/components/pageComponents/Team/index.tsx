@@ -13,21 +13,21 @@ const Team = () => {
           <img src={Debora} alt="" />
           <div className="member">
             <h2>Débora Souza</h2>
-            <h3>Fundadora</h3>
+            <h3>CTO</h3>
           </div>
         </div>
         <div>
           <img src={Cassiano} alt="" />
           <div className="member">
             <h2>Cassiano Fontaine</h2>
-            <h3>Co-Fundador</h3>
+            <h3>Gerente de Projetos</h3>
           </div>
         </div>
         <div>
           <img src={Bianca} alt="" />
           <div className="member">
             <h2>Bianca Gall Freitas</h2>
-            <h3>Co-Fundadora</h3>
+            <h3>Gerente Criativo</h3>
           </div>
         </div>
       </div>

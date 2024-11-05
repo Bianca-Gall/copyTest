@@ -2,8 +2,6 @@
   /* top: 30px; */
   position: relative;
   height: 670px;
-  /* z-index: 5; */
-  /* justify-content: space-around; */
 }
 .contactUsImg {
   position: absolute;
@@ -22,18 +20,7 @@
   height: 60px;
   background-image: linear-gradient(to top, #1a1f24, transparent);
 }
-.contactUsInputs {
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  margin: 20px;
-  margin: 10px 40px;
-}
-/* .contactUsInputs > input {
-  position: relative;
-  top: 50px;
-  margin: 10px 40px;
-} */
+
 .contactUsLine {
   display: flex;
   align-items: center;
@@ -45,8 +32,52 @@
   padding: 100px;
   color: #f1f7f7;
   word-spacing: 10px;
-  font-family: "Chakra Petch";
   font-size: 24px;
   font-weight: 600;
 }
+.contactUsButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+.contactUsInputs 
+{
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 20px;
+  margin: 10px 40px;
+}
 
+input,textarea {
+  margin: 10px;
+  width: 300px;
+  border: none;
+  background-color: transparent;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 0 4px #a4c346, 0 0 8px #a4c346;
+  /* plaveholder-color: #a4c346; */
+  color: #a4c346;
+  font-family: "Chakra Petch";
+  font-size: 16px;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease;
+}
+input:hover,
+input:valid, 
+textarea:hover,
+textarea:valid {
+  background-color: #f1f7f7;
+  color: #054d45;
+}
+input:focus, 
+textarea:focus {
+  outline: none;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #6ead87;
+}

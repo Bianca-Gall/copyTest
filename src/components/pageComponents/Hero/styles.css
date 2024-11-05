@@ -37,7 +37,6 @@
   width: 30%;
 }
 .heroText {
-  font-family: "Chakra Petch";
   position: absolute;
   top: 53%;
   left: 5%;
@@ -103,7 +102,6 @@
   background: #6ead87;
   color: #054d45;
   text-align: center;
-  font-family: "Chakra Petch";
   width: 160px;
   height: 40px;
   font-size: 14px;

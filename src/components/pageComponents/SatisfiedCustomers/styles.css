@@ -4,10 +4,8 @@
   justify-content: space-between;
   width: 100%;
   height: 500px;
-  background-color: #a4c346;
-  /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); */
-  /* margin: 50px auto; */
-  /* border-radius: 8px; */
+  background-color: #6ead87;
+
   position: relative;
 }
 
@@ -18,12 +16,12 @@
   left: 0;
   width: 100%;
   height: 60px; 
-  background-image: linear-gradient(to top, #054d45, transparent);
+  background-image: linear-gradient(to top, #f1f7f7, transparent);
 }
 .leftCustomers {
   width: 250px;
   padding: 20px;
-  background-color: #a4c346;
+  background-color: #6ead87;
   border-right: 1px solid #a4c346;
   margin-right: 10px;
 }
@@ -61,7 +59,6 @@ li.item label {
   /* filter: grayscale(100%); */
   /* color: #054d45; */
   transition: color 0.3s ease;
-  font-family: "Chakra Petch";
 }
 
 li.item input[type="radio"]:checked + label {
@@ -94,14 +91,12 @@ li.item input[type="radio"]:checked + label img {
 }
 .clientContent h2 {
   font-size: 28px;
-  font-family: "Chakra Petch";
   color: #054d45;
   margin: 0 0 10px 0;
   text-align: center;
 }
 
 .clientContent p {
-  font-family: "Chakra Petch";
   font-size: 18px;
   color: #054d45;
   line-height: 1.5;
