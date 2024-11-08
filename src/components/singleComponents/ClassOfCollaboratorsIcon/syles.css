@@ -1,10 +1,11 @@
-.classOfCollaborators{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background-color: #f1f7f7;
-    color: #6ead87;
+.classOfCollaborators {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #054d45;
+  color: #6ead87;
+  font-size: 20px;
 }

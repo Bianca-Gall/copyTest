@@ -6,8 +6,6 @@ import cactostechSemFundo from "../../../assets/cactos/cactostechSemFundo.png";
 import Lottie from "lottie-react";
 import instagram from "../../../assets/iconsAnimated/instagram.json";
 
-
-
 const Hero = () => {
   const [isBarVisible, setIsBarVisible] = useState(false);
 
@@ -27,6 +25,9 @@ const Hero = () => {
         alt="Deserto com cactos na lateral direita"
         className="heroImage"
       />
+      <button className="heroLogin">
+        <i className="uil uil-sign-right"></i>
+      </button>
       <div className="heroLogoContainer">
         <img
           src={cactosSemFundo}

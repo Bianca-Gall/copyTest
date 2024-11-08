@@ -160,3 +160,27 @@
     font-size: 26px;
   }
 }
+.heroLogin {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  font-size: 30px;
+  border-radius: 50%;
+  background-color: transparent;
+  color: #6ead87;
+  top: 20px;
+  right: 20px;
+  border-color: #6ead87;
+  box-shadow: 4px 4px 14px 1px #6ead87;
+}
+.heroLogin:hover {
+  color: #a4c346;
+  border-color: #a4c346;
+  box-shadow: 4px 4px 14px 1px #a4c346;
+}
+.heroLogin:active {
+  background-color: #f2f7f7;
+  color: #a4c346;
+  border-color: #a4c346;
+  box-shadow: 4px 4px 14px 1px #a4c346;
+}

@@ -9,6 +9,8 @@
   justify-content: end;
   background-color: #6ead87;
   border-radius: 10px;
+   box-shadow: 0 0 10px #a4c346, 0 0 20px #a4c346;
+
 }
 .cardTalentsImg {
   width: 100%;

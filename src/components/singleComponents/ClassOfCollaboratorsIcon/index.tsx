@@ -14,7 +14,11 @@ const ClassOfCollaboratorsCard: React.FC<ClassOfCollaboratorsProps> = ({
       case "firstClass":
         return <i className="uil uil-desert" />;
       case "secondClass":
-        return <i className="uil uil-mountains" />;
+        return (
+          <div style={{ transform: "rotate(90deg)" }}>
+            <i className="uil uil-mountains" />
+          </div>
+        );
       case "thirdClass":
         return <i className="uil uil-sign-alt" />;
       default:
