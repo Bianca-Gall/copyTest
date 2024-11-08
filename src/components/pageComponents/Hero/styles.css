@@ -1,0 +1,186 @@
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  height: 106vh;
+  overflow: hidden;
+}
+.hero::after {
+  content: ""; /* Cria o elemento de sombra */
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px; /* Altura da sombra gradiente */
+  background-image: linear-gradient(to top, #054d45, transparent);
+}
+.heroImage {
+  /* position: fixed; */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.5) contrast(1.2) saturate(0.8);
+}
+.heroLogoContainer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: absolute;
+  top: 5%;
+}
+.heroLogoCactos {
+  width: 16%;
+}
+.heroLogoCactosTech {
+  width: 30%;
+}
+.heroText {
+  position: absolute;
+  top: 53%;
+  left: 5%;
+  color: #f2f7f7;
+  font-size: 30px;
+  z-index: 10;
+  display: block;
+  letter-spacing: 3px;
+}
+
+/* Barra e ícone rede social */
+.heroSocialMedia {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: absolute;
+  top: 40%;
+  z-index: 10;
+  left: 0;
+  cursor: pointer;
+}
+.heroBar {
+  width: 0;
+  height: 30px;
+  background: #a4c346;
+  margin-right: 0;
+  border-radius: 0 8px 8px 0;
+  animation: slideIn 2s forwards;
+}
+@keyframes slideIn {
+  to {
+    width: 300px; /* Aumenta a largura até 300px */
+  }
+}
+.heroLottie {
+  margin-left: 10px;
+  background-color: #6ead87;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  padding: 4px;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.tooltip:before,
+.tooltip:after {
+  position: absolute;
+  content: "";
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.tooltip:before {
+  border-width: 8px 10px 8px 0;
+  border-style: solid;
+  border-color: transparent #6ead87 transparent transparent;
+  top: 10px;
+  left: 352px;
+  transform: translateY(20px);
+}
+.tooltip:after {
+  content: attr(data-tooltip);
+  background: #6ead87;
+  color: #054d45;
+  text-align: center;
+  width: 160px;
+  height: 40px;
+  font-size: 14px;
+  font-weight: bold;
+  top: 5px;
+  left: 360px;
+  padding: 12px;
+  border-radius: 5px;
+  transform: translateY(20px);
+}
+
+.tooltip:hover::before,
+.tooltip:hover::after {
+  opacity: 1;
+  transform: translateY(-2px);
+  animation: shake 500ms ease-in-out forwards;
+}
+@keyframes shake {
+  0% {
+    transform: rotate(2deg);
+  }
+  50% {
+    transform: rotate(-3deg);
+  }
+  70% {
+    transform: rotate(3deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+/* Estilos para telas médias (tablets) */
+@media only screen and (max-width: 768px) {
+  .hero {
+    height: 80vh;
+  }
+  .heroTitle {
+    font-size: 80px;
+  }
+  .heroText {
+    font-size: 30px;
+  }
+}
+
+/* Estilos para telas pequenas (smartphones) */
+@media only screen and (max-width: 480px) {
+  .hero {
+    height: 60vh;
+  }
+  .heroTitle {
+    font-size: 60px;
+  }
+  .heroText {
+    font-size: 26px;
+  }
+}
+.heroLogin {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  font-size: 30px;
+  border-radius: 50%;
+  background-color: transparent;
+  color: #6ead87;
+  top: 20px;
+  right: 20px;
+  border-color: #6ead87;
+  box-shadow: 4px 4px 14px 1px #6ead87;
+}
+.heroLogin:hover {
+  color: #a4c346;
+  border-color: #a4c346;
+  box-shadow: 4px 4px 14px 1px #a4c346;
+}
+.heroLogin:active {
+  background-color: #f2f7f7;
+  color: #a4c346;
+  border-color: #a4c346;
+  box-shadow: 4px 4px 14px 1px #a4c346;
+}

@@ -1,0 +1,48 @@
+.team {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  width: 100%;
+  height: 500px;
+  background-color: #f1f7f7;
+  background-image: radial-gradient(#6ead87 1px, #f1f7f7 1px);
+  background-size: 28px 28px;
+}
+/* .team::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-image: linear-gradient(to top, #f1f7f7, transparent);
+} */
+.teamMembers {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: start;
+  width: 100%;
+}
+img {
+  width: 280px;
+}
+.member {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  padding-left: 50px;
+  --p: 30px;
+  width: 300px;
+  height: 60px;
+  aspect-ratio: 3/2;
+  clip-path: polygon(var(--p) 0, 100% 0, calc(100% - var(--p)) 100%, 0 100%);
+  background: #1a1f24;
+}
+
+h3 {
+  color: #a4c346;
+}
+h2 {
+  color: #6ead87;
+}
