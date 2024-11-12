@@ -15,8 +15,8 @@
 }
 .loginBox {
   position: relative;
-  width: 380px;
-  height: 450px;
+  width: 400px;
+  height: 480px;
   overflow: hidden;
   border-radius: 16px;
 }
@@ -28,14 +28,25 @@
   width: 100%;
   height: 100%;
   background-color: #054d45;
-  opacity: 0.8;
+  opacity: 0.9;
   z-index: -1;
 }
 .loginForm {
   display: flex;
   width: 100%;
   height: 100%;
-  justify-content: space-around;
+  justify-content: space-evenly;
   align-items: center;
   flex-direction: column;
 }
+.noAccountLogin{
+    color: #f1f7f7;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+.buttonReturnLogin{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+   }

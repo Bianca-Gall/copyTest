@@ -12,6 +12,6 @@ const ButtonPrimary: React.FC<ButtonPrimaryProps> = ({ text }) => {
       </div>
     </div>
   );
-}
+};
 
 export default ButtonPrimary;
