@@ -160,6 +160,7 @@
     font-size: 26px;
   }
 }
+
 .heroLogin {
   position: absolute;
   width: 40px;
@@ -179,7 +180,7 @@
   box-shadow: 4px 4px 14px 1px #a4c346;
 }
 .heroLogin:active {
-  background-color: #f2f7f7;
+  background-color: #054d45;
   color: #a4c346;
   border-color: #a4c346;
   box-shadow: 4px 4px 14px 1px #a4c346;

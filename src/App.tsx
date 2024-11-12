@@ -1,26 +1,12 @@
-import React, { useState } from "react";
-import { BrowserRouter as Router } from "react-router-dom";
-import SplashScreen from "./pages/SplashScreen";
+import { BrowserRouter } from "react-router-dom";
 import AppRoutes from "./routes/AppRoutes";
 
-const App: React.FC = () => {
-  const [isSplashVisible, setIsSplashVisible] = useState(true);
-
-  const handleStart = () => {
-    setIsSplashVisible(false);
-  };
-
+function App() {
   return (
-    <div className="App">
-      {isSplashVisible ? (
-        <SplashScreen onStart={handleStart} />
-      ) : (
-        <Router>
-          <AppRoutes />
-        </Router>
-      )}
-    </div>
+    <BrowserRouter>
+      <AppRoutes />
+    </BrowserRouter>
   );
-};
+}
 
 export default App;

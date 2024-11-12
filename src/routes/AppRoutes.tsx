@@ -5,15 +5,16 @@ import Register from "../pages/Register";
 import NotFound from "../pages/NotFound";
 import SplashScreen from "../pages/SplashScreen";
 
-const AppRoutes: React.FC = () => {
+const AppRoutes = () => {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
-      <Route path="/Login" element={<Login />} />
-      <Route path="/Register" element={<Register />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/register" element={<Register />} />
+      <Route path="/splashScreen" element={<SplashScreen />} />
       <Route path="*" element={<NotFound />} />
-      <Route path="/SplashScreen" element={<SplashScreen />} />
     </Routes>
   );
 };
+
 export default AppRoutes;
