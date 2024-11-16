@@ -1,15 +1,21 @@
 import "./styles.css";
+import { useNavigate } from "react-router-dom";
 import loginCactos from "../../assets/cactos/loginCactos.jpeg";
 import ButtonTyping from "../../components/singleComponents/ButtonTyping";
 import ButtonPrimary from "../../components/singleComponents/ButtonPrimary";
 import ButtonReturn from "../../components/singleComponents/ButtonReturn";
 
 const Login = () => {
+  const navigate = useNavigate();
+
+  const handleHomeClick = () => {
+    navigate("/");
+  };
   return (
     <div className="login">
       <img src={loginCactos} alt="" className="loginCactosBackground" />
       <div className="buttonReturnLogin">
-        <ButtonReturn />
+        <ButtonReturn onClick={handleHomeClick} />
       </div>
       <div className="loginBox">
         <div className="loginForm">

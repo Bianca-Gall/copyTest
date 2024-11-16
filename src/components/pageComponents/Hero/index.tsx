@@ -32,18 +32,18 @@ const Hero = () => {
          alt="Deserto com cactos na lateral direita"
          className="heroImage"
        />
-       <button className="heroLogin" onClick={handleLoginClick}>
-         <i className="uil uil-sign-right"></i>
+       <button className="heroLogin" onClick={handleLoginClick} aria-label="Entrar na área de login">
+         <i className="uil uil-sign-right" aria-hidden="true"></i>
        </button>
        <div className="heroLogoContainer">
          <img
            src={cactosSemFundo}
-           alt="Logomarca CactosTech"
+           alt="Cactos da logomarca CactosTech"
            className="heroLogoCactos"
          />
          <img
            src={cactostechSemFundo}
-           alt="Logomarca CactosTech"
+           alt="Texto Cactos Tech da Logomarca CactosTech"
            className="heroLogoCactosTech"
          />
        </div>
@@ -59,17 +59,19 @@ const Hero = () => {
              loop={true}
              className="heroLottie"
              style={{ opacity: isBarVisible ? 1 : 0 }}
+            //  aria-hidden="true"
+            //  aria-label="Redireciona para o Instagram"
            />
          </span>
        </div>
 
-       <p className="heroText">
+       <h3 className="heroText">
          Transformamos desafios <br />
          em oportunidade <br />
          criando soluções <br />
          que florescem <br />
          em qualquer ambiente.
-       </p>
+       </h3>
      </div>
    );
 };

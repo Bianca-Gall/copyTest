@@ -4,12 +4,6 @@ import "./styles.css";
 const About = () => {
   return (
     <div className="about">
-      {/* <img
-          src={circuit}
-          alt="Deserto com cactos na lateral direita"
-          className="aboutImage"
-        /> */}
-
       <div>
         <h1>Sobre a CactosTech</h1>
         <div className="aboutFirstLine">

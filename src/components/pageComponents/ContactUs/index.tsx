@@ -31,7 +31,7 @@ const ContactUs = () => {
               placeholder="Nos conte sobre o seu projeto"
             />
             <div className="contactUsButton">
-              <Button text="ENVIAR" />
+              <Button text="ENVIAR" aria-label="Enviar" />
             </div>
           </div>
         </div>

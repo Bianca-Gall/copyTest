@@ -1,9 +1,9 @@
 import "./styles.css";
 
-const ButtonReturn = () => {
+const ButtonReturn = ({ onClick }) => {
   return (
     <div>
-      <button className="buttonReturn">
+      <button className="buttonReturn" onClick={onClick}>
         <div className="buttonReturnBox">
           <span className="buttonReturnElement">
             <svg viewBox="0 0 46 40" >

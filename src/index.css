@@ -8,7 +8,6 @@ body {
   background-color: #054d45;
 }
 h1 {
-  font-family: "Chakra Petch";
   font-size: 50px;
   font-weight: 600;
   color: transparent;
@@ -29,12 +28,6 @@ h1 {
   align-items: center;
   justify-content: center;
 }
-h4 {
-  font-family: "Chakra Petch";
-  font-size: 20px;
-  font-weight: 600;
-  color: #f1f7f7;
-}
 @keyframes typing {
   from {
     width: 0;
@@ -43,15 +36,19 @@ h4 {
     width: 22ch; /* Correspondente ao número de caracteres */
   }
 }
-
 @keyframes blink {
   50% {
-    border-color: #000; /* Cor da borda enquanto pisca */
+    border-color: #1a1f24; /* Cor da borda enquanto pisca */
   }
 }
-
 h1.completed {
   border-right: none; /* Remove o cursor quando a digitação é concluída */
+}
+
+h4 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #f1f7f7;
 }
 
 /* Estilização do scrollbar */
