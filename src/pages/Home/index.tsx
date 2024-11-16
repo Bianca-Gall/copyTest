@@ -7,13 +7,13 @@ import ContactUs from "../../components/pageComponents/ContactUs";
 import Contact from "../../components/pageComponents/Contact";
 import Team from "../../components/pageComponents/Team";
 import Talents from "../../components/pageComponents/Talents";
-import cactosSemFundo from "../../assets/cactos/cactosSemFundo.png";
+// import cactosSemFundo from "../../assets/cactos/cactosSemFundo.png";
 
 const Home = () => {
   return (
     <div>
    
-        <img className="logoCactosAnimation"  src={cactosSemFundo} alt="Cactos logo" />
+        {/* <img className="logoCactosAnimation"  src={cactosSemFundo} alt="Cactos logo" /> */}
    
       <Hero />
       <WhatWeDo />
