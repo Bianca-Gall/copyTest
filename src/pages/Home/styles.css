@@ -1,0 +1,33 @@
+/* .logoCactosAnimation {
+  position: fixed;
+  z-index: 100;
+  width: 16%;
+  left: 5%;
+  right: 5%;
+
+  animation: logoAnimation 0.5s ease-in-out forwards;
+  animation-timeline: view();
+}
+
+@keyframes logoAnimation {
+  0% {
+    top: 0; /* Canto superior esquerdo */
+    left: 0;
+    transform: scale(1); /* Tamanho inicial */
+  }
+  25% {
+    top: 25%; /* Um quarto da altura da tela */
+    left: 25%; /* Um quarto da largura da tela */
+    transform: scale(0.8); /* Reduz tamanho */
+  }
+  50% {
+    top: 50%; /* Centro da tela */
+    left: 50%; /* Centro da tela */
+    transform: scale(0.6); /* Reduz ainda mais */
+  }
+  100% {
+    top: calc(100% - 16%); /* Quase no canto inferior direito */
+    left: calc(100% - 16%); /* Evita que saia da tela */
+    transform: scale(0.4); /* Tamanho final */
+  }
+} */
