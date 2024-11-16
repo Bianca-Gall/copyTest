@@ -44,6 +44,18 @@
   width: 50%;
   padding: 20px;
 }
+.aboutFirstText,
+.aboutThirdText {
+  animation: appearRight 1ms ease-in-out;
+  animation-timeline: view();
+  animation-range: cover 0% cover 40%;
+}
+.aboutSecondText {
+  animation: appearLeft 1ms ease-in-out;
+  animation-timeline: view();
+  animation-range: cover 0% cover 40%;
+}
+
 .aboutFirstImg,
 .aboutThirdImg {
   background-color: #a4c346;

@@ -38,6 +38,9 @@
   word-spacing: 10px;
   font-size: 24px;
   font-weight: 600;
+  animation: appearRight 1ms ease-in-out;
+  animation-timeline: view();
+  animation-range: cover 0% cover 50%;
 }
 .contactUsButton {
   display: flex;
