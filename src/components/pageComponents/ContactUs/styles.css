@@ -55,6 +55,9 @@
   flex-direction: column;
   margin: 20px;
   margin: 10px 40px;
+  animation: scaleUp 1ms ease-in-out;
+  animation-timeline: view();
+  animation-range: cover 0% cover 50%;
 }
 
 input,
@@ -87,4 +90,9 @@ textarea:focus {
 input::placeholder,
 textarea::placeholder {
   color: #6ead87;
+}
+.contactUsSocialMedia {
+  animation: scaleUp 1ms ease-in-out;
+  animation-timeline: view();
+  animation-range: cover 0% cover 30%;
 }

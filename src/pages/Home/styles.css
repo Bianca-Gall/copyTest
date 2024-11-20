@@ -7,7 +7,7 @@
 
   animation: logoAnimation 0.5s ease-in-out forwards;
   animation-timeline: view();
-}
+} */
 
 @keyframes logoAnimation {
   0% {
@@ -30,4 +30,4 @@
     left: calc(100% - 16%); /* Evita que saia da tela */
     transform: scale(0.4); /* Tamanho final */
   }
-} */
+}

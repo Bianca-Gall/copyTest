@@ -19,7 +19,9 @@ const ContactUs = () => {
               campo abaixo e deixe nossa equipe transformar sua visão em
               realidade (sem espinhos, prometemos!).
             </p>
-            <SocialMedia />
+            <div className="contactUsSocialMedia">
+              <SocialMedia />
+            </div>
           </div>
           <div className="contactUsInputs">
             <input type="text" required placeholder="Nome" />

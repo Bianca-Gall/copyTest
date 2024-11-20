@@ -1,7 +1,6 @@
 import "./styles.css";
 import CardTalents from "../../singleComponents/CardTalents";
 
-
 const Talents = () => {
   const collaborators = [
     { name: "Alice", position: "Open to work", classType: "firstClass" },
@@ -27,29 +26,27 @@ const Talents = () => {
         <i className="uil uil-desert classOfCollaborators" />
         <div className="infoClassTalents">
           <h5 className="infoClassTalentsTitle">Explorando o deserto</h5>
-          <p>
-            Exploradores em fase inicial, caminhando em sua jornada com as
-            primeiras tasks.
+          <p className="infoClassTalentsText">
+            Programadores exploradores em fase inicial, caminhando em sua
+            jornada com as primeiras tasks.
           </p>
         </div>
-
         <i
           className="uil uil-mountains classOfCollaborators"
           style={{ transform: "rotate(90deg)" }}
         />
-
         <div className="infoClassTalents">
           <h5 className="infoClassTalentsTitle">Primeiros espinhos</h5>
-          <p>
-            Colaboradores que finalizaram seu primeiro projeto e mostraram que
+          <p className="infoClassTalentsText">
+            Programadores que finalizaram seu primeiro projeto e mostraram que
             têm o que é preciso para superar desafios.
           </p>
         </div>
         <i className="uil uil-sign-alt classOfCollaborators" />
         <div className="infoClassTalents">
           <h5 className="infoClassTalentsTitle">Raízes profundas</h5>
-          <p>
-            Profissionais que atuaram em vários projetos, demonstrando robustez
+          <p className="infoClassTalentsText">
+            Programadores que atuaram em vários projetos, demonstrando robustez
             e a capacidade de se enraizar onde for necessário.
           </p>
         </div>
