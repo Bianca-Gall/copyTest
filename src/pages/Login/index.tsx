@@ -19,7 +19,7 @@ const Login = () => {
       </div>
       <div className="loginBox">
         <div className="loginForm">
-          <h1>Login</h1>
+          <h1 className="loginTitle">Login</h1>
           <input type="text" placeholder="Email" />
           <input type="password" placeholder="Senha" />
           <ButtonPrimary text="Entrar" />

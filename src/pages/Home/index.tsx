@@ -18,7 +18,7 @@ const Home = () => {
       <Hero />
       <WhatWeDo />
       <About />
-      <SatisfiedCustomers />
+      {/* <SatisfiedCustomers /> */}
       <Team />
       <Talents />
       <ContactUs />

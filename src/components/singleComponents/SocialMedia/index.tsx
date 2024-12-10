@@ -26,7 +26,7 @@ const SocialMedia = () => {
               ></path>
             </svg>
           </a>
-          <div className="tooltip">LinkedIn</div>
+          <div className="tooltipSocialMedia">LinkedIn</div>
         </li>
         <li className="icon-content">
           <a
@@ -50,7 +50,7 @@ const SocialMedia = () => {
               ></path>
             </svg>
           </a>
-          <div className="tooltip">GitHub</div>
+          <div className="tooltipSocialMedia">GitHub</div>
         </li>
         <li className="icon-content">
           <a
@@ -74,7 +74,7 @@ const SocialMedia = () => {
               ></path>
             </svg>
           </a>
-          <div className="tooltip">Instagram</div>
+          <div className="tooltipSocialMedia">Instagram</div>
         </li>
       </ul>
     </div>

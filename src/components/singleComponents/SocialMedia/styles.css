@@ -12,7 +12,7 @@ ul {
   margin: 0 30px;
   position: relative;
 }
-.example-2 .icon-content .tooltip {
+.example-2 .icon-content .tooltipSocialMedia {
   position: absolute;
   top: -30px;
   left: 50%;
@@ -25,7 +25,7 @@ ul {
   font-size: 14px;
   transition: all 0.3s ease;
 }
-.example-2 .icon-content:hover .tooltip {
+.example-2 .icon-content:hover .tooltipSocialMedia {
   opacity: 1;
   visibility: visible;
   top: -50px;
@@ -70,16 +70,16 @@ ul {
 }
 
 .example-2 .icon-content a[data-social="linkedin"] .filled,
-.example-2 .icon-content a[data-social="linkedin"] ~ .tooltip {
+.example-2 .icon-content a[data-social="linkedin"] ~ .tooltipSocialMedia {
   background-color: #0274b3;
 }
 
 .example-2 .icon-content a[data-social="github"] .filled,
-.example-2 .icon-content a[data-social="github"] ~ .tooltip {
+.example-2 .icon-content a[data-social="github"] ~ .tooltipSocialMedia {
   background-color: #24262a;
 }
 .example-2 .icon-content a[data-social="instagram"] .filled,
-.example-2 .icon-content a[data-social="instagram"] ~ .tooltip {
+.example-2 .icon-content a[data-social="instagram"] ~ .tooltipSocialMedia {
   background: linear-gradient(
     45deg,
     #405de6,
@@ -91,6 +91,6 @@ ul {
   );
 }
 .example-2 .icon-content a[data-social="youtube"] .filled,
-.example-2 .icon-content a[data-social="youtube"] ~ .tooltip {
+.example-2 .icon-content a[data-social="youtube"] ~ .tooltipSocialMedia {
   background-color: #ff0000;
 }

@@ -57,9 +57,9 @@ const SatisfiedCustomers: React.FC = () => {
           ))}
         </ul>
       </div>
-
       <div className="middleBorder"></div>
-
+      
+      
       <div className="rightCustomers">
         {Object.entries(datas).map(([clientName, clientText, clientImages]) =>
           selectedClient === clientName ? (

@@ -6,10 +6,16 @@
 .topWhatWeDo {
   position: relative;
   display: flex;
-  align-items: center;
+  /* align-items: center; */
   width: 100%;
   height: 290px;
   flex-direction: column;
+}
+.topWhatWeDoText {
+  margin-left: 20px;
+  animation: scaleUp 1ms ease-in-out;
+  animation-timeline: view();
+  animation-range: cover 0% cover 40%;
 }
 .iconWhatWeDoContainer {
   display: flex;
@@ -30,6 +36,7 @@
   padding-left: 50px;
   padding-right: 80px;
   z-index: 2;
+  top: 40px;
   width: 100%;
   height: 50%;
 }
@@ -57,7 +64,7 @@
   display: flex;
   align-items: center;
   width: 100%;
-  height: 850px;
+  height: 1000px;
   flex-direction: column;
   background-color: #6ead87;
   position: relative;
@@ -81,15 +88,14 @@
   justify-content: space-around;
   left: 0;
   width: 100%;
-  height: 650px;
+  height: 750px;
+
   /* background-color: #1a1f24; */
-  
 }
 .cardWhatWeDo::after {
   content: "";
   position: absolute;
   bottom: 0;
-  /* left: 0; */
   width: 90%;
   height: 40px;
   background-image: linear-gradient(to top, #a4c346, transparent);

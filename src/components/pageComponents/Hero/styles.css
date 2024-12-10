@@ -164,8 +164,7 @@
   box-shadow: 4px 4px 14px 1px #a4c346;
 }
 
-/* Estilos para telas médias (tablets) */
-@media only screen and (max-width: 768px) {
+/* @media only screen and (max-width: 768px) {
   .hero {
     height: 80vh;
   }
@@ -177,7 +176,6 @@
   }
 }
 
-/* Estilos para telas pequenas (smartphones) */
 @media only screen and (max-width: 480px) {
   .hero {
     height: 60vh;
@@ -188,4 +186,60 @@
   .heroText {
     font-size: 26px;
   }
-}
+} */
+
+
+/* Estilos para telas médias (tablets) */
+/* @media only screen and (max-width: 768px) {
+  .hero {
+    height: 80vh;
+  }
+  .heroText {
+    font-size: 24px;
+    left: 10%;
+  }
+  .heroLogoCactos {
+    width: 20%;
+  }
+  .heroLogoCactosTech {
+    width: 40%;
+  }
+  .heroSocialMedia {
+    top: 50%;
+    left: 5%;
+  }
+  .heroBar {
+    width: 150px;
+  }
+} */
+
+/* Estilos para telas pequenas (smartphones) */
+/* @media only screen and (max-width: 480px) {
+  .hero {
+    height: 60vh;
+  }
+  .heroText {
+    font-size: 16px;
+    left: 5%;
+  }
+  .heroLogoCactos {
+    width: 30%;
+  }
+  .heroLogoCactosTech {
+    width: 50%;
+  }
+  .heroSocialMedia {
+    top: 60%;
+    left: 5%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .heroBar {
+    width: 120px;
+    height: 20px;
+  }
+  .heroLottie {
+    width: 25px;
+    height: 25px;
+  }
+} */

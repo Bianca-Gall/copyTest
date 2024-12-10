@@ -36,7 +36,7 @@ const WhatWeDo = () => {
       </div>
       <div className="topWhatWeDo">
         <h1>O que fazemos?</h1>
-        <h4>Soluções Digitais Sob Medida para Cada Desafio</h4>
+        <h4 className="topWhatWeDoText">Soluções Digitais Sob Medida para Cada Desafio!</h4>
         <div className="iconWhatWeDoContainer">
           <Lottie animationData={apple} loop={true} className="iconWhatWeDo" />
           <Lottie
